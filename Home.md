@@ -27,7 +27,7 @@ Slackの `#tlab-operator`チャンネルで聞きましょう
 
 If you joined Takeda lab, you had better to read this page.
 
-## our groups
+## Our groups
 We have some research groups below.
 (Please update your group's description by yourself.)
 - Web
