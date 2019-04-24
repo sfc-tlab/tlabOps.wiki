@@ -18,6 +18,17 @@
 - VR
   - 仮想空間のアーキテクチャの開発
 
+## スケジュール
+基本的なスケジュールは以下のURLにあります。 *随時アップデート* していきますので一度確認してそれきりではなく、予定を確認する時は *最新版* を確認してください。
+https://github.com/sfc-tlab/tlabOps/blob/2019/spring/whole-schedule.md
+
+また、研究会の主だった予定を追加したgoogleカレンダーを用意したのでこちらを自分のgoogleカレンダーに追加する事もできます。
+
+カレンダーURL: https://calendar.google.com/calendar?cid=MXQ2bmQydDE3MGJsOGNuY3QzZW9pdGwzOG9AZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ
+
+カレンダーの共有のヘルプ: https://support.google.com/calendar/answer/37082?hl=ja
+
+
 ## 質問
 - Q: 研究室はどこにありますか?
   - A: Δ(デルタ)館 S203.
@@ -43,6 +54,18 @@ We have some research groups below.
 
 - VR
   - Developing VR world architecture.
+
+## Schedule
+Basic schedule is in below url. *It is sometimes updated*,  so you have to better to check latest version from this URL 
+https://github.com/sfc-tlab/tlabOps/blob/2019/spring/whole-schedule.md
+
+また、研究会の主だった予定を追加したgoogleカレンダーを用意したのでこちらを自分のgoogleカレンダーに追加する事もできます。
+In addition, you can add lab's google calendar to your google calendar.
+
+Calendar URL: https://calendar.google.com/calendar?cid=MXQ2bmQydDE3MGJsOGNuY3QzZW9pdGwzOG9AZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ
+
+How to add google calendar to your account: https://support.google.com/calendar/answer/37082?hl=en
+
 
 ## QA
 - Q: Where is our lab?
