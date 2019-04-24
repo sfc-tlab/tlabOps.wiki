@@ -21,11 +21,9 @@
 ## 質問
 - Q: 研究室はどこにありますか?
   - A: Δ(デルタ)館 S203.
-- Q: 学期中にしなければならない事は?
-  - A: もし
-  - A: If you ware 6th semester, usually, you have to do [TERM]() presentation.
-  - A: 
 
+### その他の質問
+Slackの `#tlab-operator`チャンネルで聞きましょう
 
 If you joined Takeda lab, you had better to read this page.
 
@@ -49,7 +47,6 @@ We have some research groups below.
 ## QA
 - Q: Where is our lab?
   - A: Delta South S203.
-- Q: What do we have to do while a semester?
-  - A: If you ware in graduate project, you have to do presentation about work in progress of your project.
-  - A: If you ware 6th semester, usually, you have to do [TERM]() presentation.
-  - A: 
+
+### Other question
+Please ask in `#tlab-operator` channel of Slack.
