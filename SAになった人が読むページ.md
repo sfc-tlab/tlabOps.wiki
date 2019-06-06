@@ -12,3 +12,14 @@
 - 出欠管理の方法を自分のやりやすい方法で考える
   - Felicaで学生証を読むコードがあるのでこれを使うと多少は楽かも(?)
   - https://github.com/Im-neko/attendById
+
+## 毎週する事
+- 出欠管理
+- 活動内容の決定
+
+## 発表の時にする事
+- 発表順の決定
+- 進行
+- タイムキーパー
+  - http://maruta.github.io/timekeeper/#t1=15:00&t2=20:00&t3=25:00&m=Click%20to%20edit%20this%20message.
+  - これを普段は使うようにしている
