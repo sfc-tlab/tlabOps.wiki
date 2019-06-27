@@ -16,6 +16,9 @@
 ## 毎週する事
 - 出欠管理
 - 活動内容の決定
+- issueの確認
+  - tlabOpsと_tlabOpsのissuesを古いやつから全部確認する。
+- 何かやらなければいけない事がないか確認し、issueを立てる。
 
 ## 発表の時にする事
 - 発表順の決定
@@ -23,3 +26,6 @@
 - タイムキーパー
   - http://maruta.github.io/timekeeper/#t1=15:00&t2=20:00&t3=25:00&m=Click%20to%20edit%20this%20message.
   - これを普段は使うようにしている
+
+## tlabOpsと_tlabOpsの違い
+_tlabOpsはプライベートリポジトリになっているので名簿やorfのネタなどの外部公開しない方が良いデータはこちらのリポジトリ(issueやwiki)で管理する
