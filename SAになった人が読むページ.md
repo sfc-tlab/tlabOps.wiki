@@ -10,6 +10,9 @@
   - https://github.com/Im-neko/attendById
 
 - 新しく入ったメンバーをslackとgithubに招待する
+- 予定をgoogle calenderに追加していく
+- カレンダーが新しくなるとslackの連携が切れるので注意
+  - https://github.com/sfc-tlab/tlabOps/wiki#%E3%82%B9%E3%82%B1%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB
 
 ## 毎週する事
 - 出欠管理
