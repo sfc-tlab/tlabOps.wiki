@@ -55,7 +55,7 @@ https://github.com/sfc-tlab/tlabOps/blob/master/whole-schedule.md
 
 また、研究会の主だった予定を追加したgoogleカレンダーを用意したのでこちらを自分のgoogleカレンダーに追加する事もできます。
 
-カレンダーURL: https://calendar.google.com/calendar?cid=MXQ2bmQydDE3MGJsOGNuY3QzZW9pdGwzOG9AZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ
+カレンダーURL: https://calendar.google.com/calendar/b/3?cid=a2Vpby5qcF8zZWwwNmQwcDZ0cDQyODdlcDN0ZzRqMzA4Y0Bncm91cC5jYWxlbmRhci5nb29nbGUuY29t
 
 カレンダーの共有のヘルプ: https://support.google.com/calendar/answer/37082?hl=ja
 
