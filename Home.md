@@ -24,8 +24,7 @@ WIPとは旧人になって最初に取り組むプロジェクトです．新�
 形式は情報処理学会(IPSJ)形式が推奨されていますが、近い形であれば他の物でも構いません。
 
 texテンプレートが一応あるので使いたい方はご自由にどうぞ
-結構ガバガバなのでPR待っています。
-https://github.com/Im-neko/tex-template
+https://github.com/Im-neko/yokou-template
 
 
 ## グループ
